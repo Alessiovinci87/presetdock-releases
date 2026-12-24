@@ -17,7 +17,7 @@
 
 - **Windows 10 and 11.** No Mac version yet.
 - **Your files stay on your computer.** PresetDock never sells, shares or uploads presets. The AI assistant receives your question and a technical description of candidate presets, never the files.
-- **14-day full trial**, then a one-time licence: EUR 24.99 (EUR 19.99 at launch) with 100 AI searches included. VAT included.
+- **7-day full trial**, then a one-time licence: EUR 19.99 until December 31, 2026, then EUR 29.99, with 100 AI searches included. VAT included.
 - Works with presets made for Helix Floor, LT, Rack, Native, HX Stomp, HX Stomp XL, HX Effects and Helix Stadium. POD Go presets use a different format and are not supported.
 
 ## About this repository
@@ -28,7 +28,7 @@ This repository only hosts the installers and the automatic updates. PresetDock'
 
 ## In italiano
 
-**PresetDock è un'app per Windows che trasforma i preset Helix che hai già in una libreria unica, in cui cerchi tutto in pochi secondi**: per suono, ampli, cassa, effetto o artista, oppure descrivendo il suono a parole. Legge preset `.hlx`, setlist `.hls` e preset Helix Stadium `.hsp`, prepara la pedaliera per la serata ed esporta la setlist per HX Edit. I file restano sul tuo computer. Prova completa di 14 giorni.
+**PresetDock è un'app per Windows che trasforma i preset Helix che hai già in una libreria unica, in cui cerchi tutto in pochi secondi**: per suono, ampli, cassa, effetto o artista, oppure descrivendo il suono a parole. Legge preset `.hlx`, setlist `.hls` e preset Helix Stadium `.hsp`, prepara la pedaliera per la serata ed esporta la setlist per HX Edit. I file restano sul tuo computer. Prova completa di 7 giorni.
 
 **[presetdock.com](https://presetdock.com)** · [Domande](https://presetdock.com/domande) · [Guide](https://presetdock.com/guide)
 
